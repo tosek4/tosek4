@@ -27,11 +27,3 @@ Mobile
 Database
 - PostgreSQL
 - Kysely
-
-Currently building:
-🚀 MemberStack and MemberStack-mobile
-
-Currently learning:
-• System Design
-• Docker
-• AWS
